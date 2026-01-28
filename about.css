@@ -1,0 +1,27 @@
+.you{
+    background-color: rgba(202, 34, 34, 0.76);
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding-right: 5px;
+    padding-left: 5px;
+
+}
+.you a{
+    text-decoration: none;
+    color: white;
+}
+.you a:hover{
+    color: rgb(211, 48, 75);;
+}
+
+.lol{
+    display:flex ;
+    width: 300px;
+    height: 300px;
+    gap: 5px;
+    margin-left: auto;
+    margin-right: auto;
+    justify-content: center;
+}
