@@ -1,0 +1,76 @@
+body{
+    margin-top: 0;
+    margin-right: 0;
+    margin-left: 0;
+    /* background-color:rgba(16, 47, 129, 0.76); */
+    /* background-color:  rgba(52, 102, 240, 0.76); */
+    
+}
+.me{
+    background-color:  rgba(52, 102, 240, 0.76);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    color: white;
+    padding-right: 5px;
+    padding-left: 5px;
+    position: sticky;
+    top: 0;
+    right: 0;
+    left: 0;
+}
+.me a{
+    color: white;
+    text-decoration: none;
+}
+.me a:hover{
+    color: rgb(138, 166, 243);
+}
+img{
+    width: 1350px;
+    height: 300px;
+}
+.mother_1{
+    display: flex;
+    gap: 150px;
+    margin-top: 15px;
+    margin-bottom: 7px;
+    justify-content: center;
+    margin-bottom: 70px;
+}
+.mother_1 div{
+    /* border: 1px solid   rgba(52, 102, 240, 0.76); */
+    flex-basis: 250px;
+    border-radius: 5px;
+    padding: 10px;
+}
+.mother_1 div h3{
+    color: rgba(52, 102, 240, 0.76);
+}
+.mother_1 div p{
+    text-decoration: underline;
+    text-decoration-color: rgba(52, 102, 240, 0.76);
+    /* color: white; */
+}
+.mother_2{
+    display: flex;
+    gap: 150px;
+    margin-top: 15px;
+    margin-bottom: 7px;
+    justify-content: center;
+}
+.mother_2 div{
+    /* border: 1px solid   rgba(52, 102, 240, 0.76); */
+    flex-basis: 250px;
+    border-radius: 5px;
+    padding: 10px;
+}
+.mother_2 div h3{
+    color: rgba(52, 102, 240, 0.76);
+}
+.mother_2 div p{
+    text-decoration: underline;
+    text-decoration-color: rgba(52, 102, 240, 0.76);
+    
+    /* color: white; */
+}

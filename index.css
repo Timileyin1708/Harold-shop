@@ -1,11 +1,21 @@
+body{
+    margin-top: 0;
+    margin-right: 0;
+    margin-left: 0;
+    
+}
 .me{
-    background-color: rgba(202, 34, 34, 0.76);
+    background-color:  rgba(52, 102, 240, 0.76);
     display: flex;
     align-items: center;
     justify-content: space-between;
     color: white;
     padding-right: 5px;
     padding-left: 5px;
+    position: sticky;
+    top: 0;
+    right: 0;
+    left: 0;
 }
 .me a{
     color: white;
@@ -14,42 +24,95 @@
 .me a:hover{
     color:  rgba(202, 34, 34, 0.76);
 }
-.parent_div{
+.div1{
+    background-color: rgba(144, 168, 236, 0.76);
+    color: white;
+    text-align: center;
+    padding: 100px;
+   
+}
+.div1 h1{
+    font-size: 48px;
+}
+.div1 p{
+    font-size: 18px;
+    margin-bottom: 30px;
+}
+.small_btn{
+    background-color: whitesmoke;
+    border: none;
+    color:rgba(202, 34, 34, 0.76) ;
+    padding: 13px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+.small_btn:hover{
+    background-color: rgba(144, 168, 236, 0.76);
+}
+.big_btn{
+    color: whitesmoke;
+    padding: 13px;
+    border: 2px solid whitesmoke;
+    background: transparent;
+    border-radius: 5px;
+}
+.parent_section{
     display: flex;
     justify-content: center;
-    gap: 5px;
+    background-color: rgba(176, 192, 238, 0.76);
+    gap: 20px;
+    padding: 60px;
 }
-.parent_div div{
-    flex-basis: 300px;
-    border: 1px solid rgba(202, 34, 34, 0.76);
+.feature{
+    background-color: white;
+    text-align: center;
+    border-radius: 8px;
+    padding: 20px;
+}
+.categories{
+    text-align: center;
+}
+.category_div{
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+}
+.categories_child{
+    background-color:rgba(152, 170, 223, 0.938) ;
+    padding: 40px;
     border-radius: 5px;
-    
+    font-weight: bold;
+    cursor: pointer;
+}
+.categories_child:hover{
+    background-color: rgb(110, 211, 241);
+    color: white;
+}
+.buy{
+    text-align: center;
+    background-color:rgba(144, 168, 236, 0.76) ;
+    padding: 60px;
+    margin-top: 30px;
+    color: white;
+}
+.footer{
+    background-color: black;
+    color: white;
+    padding: 20px;
+    text-align: center;
 
 }
-.parent_div div p{
-    padding-left: 5px;
-    padding-right: 5px;
-}
-img{
-    width: 300px;
-}
-form{
-    background-color:rgb(179, 22, 22) ;
-    width: 300px;
-    margin-left: auto;
-    margin-right: auto;
-    padding-top: 5px;
-    padding-bottom: 5px;
-    text-align: center;
-    color: white;
-    border-radius: 7px;
-    
-}
-form button{
-    margin-top: 5px;
-    background-color:rgb(179, 22, 22) ;
-    border: none;
-    color: white;
-    border:1px solid white;
-    border-radius: 3px;
+@media screen and (max-width:600px) {
+    body{
+        overflow-x:  hidden;
+        padding-left: 5px;
+        padding-right: 5px;
+        
+    }
+    .parent_section{
+        flex-direction: column;
+    }
+    .category_div{
+        flex-direction: column;
+    }
 }
